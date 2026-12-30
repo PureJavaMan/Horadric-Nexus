@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a problem with Horadric Nexus.
+title: "[Bug]: "
+body:
+  - type: input
+    id: nexus
+    attributes:
+      label: Horadric Nexus version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Diablo II Resurrected version
+    validations:
+      required: true
+  - type: input
+    id: loader
+    attributes:
+      label: D2RLoader version
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Windows version, LoD or RotW, other plugins.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What happened and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or error messages
+      description: Do not include private saves or personal information.
