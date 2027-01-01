@@ -8,7 +8,13 @@ Horadric Nexus is a free, independent in-game extension for **Diablo II: Resurre
 
 Nexus runs as a set of native [D2RLoader](https://d2rloader.net/download.html) plugins, rather than as a traditional game-data mod.
 
-**[Download / Releases](https://github.com/PureJavaMan/Horadric-Nexus/releases) · [Installation](docs/INSTALLATION.md) · [Screenshots](docs/SCREENSHOTS.md) · [FAQ](docs/FAQ.md) · [Report an issue](https://github.com/PureJavaMan/Horadric-Nexus/issues)**
+**[Download for free](https://github.com/PureJavaMan/Horadric-Nexus/releases) · [Trailer](#official-trailer) · [Installation](docs/INSTALLATION.md) · [Screenshots](docs/SCREENSHOTS.md) · [FAQ](docs/FAQ.md) · [Report an issue](https://github.com/PureJavaMan/Horadric-Nexus/issues)**
+
+## Official Trailer
+
+[![Horadric Nexus 1.0 — Official Trailer](https://i.ytimg.com/vi/eCl_kfmOxE0/maxresdefault.jpg)](https://youtu.be/eCl_kfmOxE0)
+
+**[Watch the trailer on YouTube](https://youtu.be/eCl_kfmOxE0)** · [Horadric Nexus channel](https://www.youtube.com/@HoradricNexus)
 
 ## Features
 
@@ -40,6 +46,8 @@ Nexus runs as a set of native [D2RLoader](https://d2rloader.net/download.html) p
 ## Download and installation
 
 **Public beta — 1.0.0**
+
+**[Download Horadric Nexus for free](https://github.com/PureJavaMan/Horadric-Nexus/releases)**
 
 The installer and its SHA-256 checksum are distributed through [GitHub Releases](https://github.com/PureJavaMan/Horadric-Nexus/releases). If no release is listed, the installer has not yet been published. The repository's automatic source-code archives are not installers.
 
